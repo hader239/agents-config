@@ -1,2 +1,2 @@
 # agents-config
-rules, skills etc. for AI agents
+Personal rules, skills etc. for AI agents
